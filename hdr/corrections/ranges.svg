@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 393" width="1000" height="393" role="img" aria-labelledby="title desc">
+<title id="title">The influence of meter correction on HDR measurements</title>
+<desc id="desc">Full-code Rec.709 patches. Red spans 1.33 to 13.35, magenta 6.34 to 11.22, and blue 21.57 to 22.88 delta E ITP. Each point represents a meter setting.</desc>
+<rect width="1000" height="393" rx="14" fill="#101e30"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#f3f9ff">
+<text x="36" y="49" font-weight="bold" font-size="29">Same HDR profile, seven meter settings</text>
+<text x="36" y="83" font-size="18" fill="#bed1e5">Rec.709 at 203-nit reference white   /   ΔE ITP, lower is closer to the target</text>
+<path d="M165 132v184" stroke="#35465b"/>
+<text x="165" y="123" font-size="16" fill="#dbedff" text-anchor="middle">0</text>
+<path d="M285 132v184" stroke="#35465b"/>
+<text x="285" y="123" font-size="16" fill="#dbedff" text-anchor="middle">5</text>
+<path d="M405 132v184" stroke="#35465b"/>
+<text x="405" y="123" font-size="16" fill="#dbedff" text-anchor="middle">10</text>
+<path d="M525 132v184" stroke="#35465b"/>
+<text x="525" y="123" font-size="16" fill="#dbedff" text-anchor="middle">15</text>
+<path d="M645 132v184" stroke="#35465b"/>
+<text x="645" y="123" font-size="16" fill="#dbedff" text-anchor="middle">20</text>
+<path d="M765 132v184" stroke="#35465b"/>
+<text x="765" y="123" font-size="16" fill="#dbedff" text-anchor="middle">25</text>
+<text x="810" y="123" font-size="17" fill="#dbedff" text-anchor="start">Range</text>
+<text x="36" y="167" font-size="21" fill="#dbedff" text-anchor="start">Red</text>
+<path d="M196.93546363284452 160H485.29001519925305" stroke="#ff897c" stroke-width="4"/>
+<circle cx="415.66" cy="146" r="5" fill="#ff897c" stroke="#101e30"/>
+<circle cx="478.75" cy="160" r="5" fill="#ff897c" stroke="#101e30"/>
+<circle cx="485.29" cy="174" r="5" fill="#ff897c" stroke="#101e30"/>
+<circle cx="476.38" cy="151" r="5" fill="#ff897c" stroke="#101e30"/>
+<circle cx="477.67" cy="166" r="5" fill="#ff897c" stroke="#101e30"/>
+<circle cx="484.56" cy="179" r="5" fill="#ff897c" stroke="#101e30"/>
+<path d="M196.94 151l9 9-9 9-9-9z" fill="white" stroke="#101e30"/>
+<text x="810" y="167" font-size="21" fill="#ff897c" text-anchor="start">1.33 – 13.35</text>
+<text x="36" y="229" font-size="21" fill="#dbedff" text-anchor="start">Magenta</text>
+<path d="M317.1006786650904 222H434.3704271586223" stroke="#f4a1e0" stroke-width="4"/>
+<circle cx="354.96" cy="208" r="5" fill="#f4a1e0" stroke="#101e30"/>
+<circle cx="340.36" cy="222" r="5" fill="#f4a1e0" stroke="#101e30"/>
+<circle cx="317.10" cy="236" r="5" fill="#f4a1e0" stroke="#101e30"/>
+<circle cx="319.21" cy="213" r="5" fill="#f4a1e0" stroke="#101e30"/>
+<circle cx="322.74" cy="228" r="5" fill="#f4a1e0" stroke="#101e30"/>
+<circle cx="320.71" cy="241" r="5" fill="#f4a1e0" stroke="#101e30"/>
+<path d="M434.37 213l9 9-9 9-9-9z" fill="white" stroke="#101e30"/>
+<text x="810" y="229" font-size="21" fill="#f4a1e0" text-anchor="start">6.34 – 11.22</text>
+<text x="36" y="291" font-size="21" fill="#dbedff" text-anchor="start">Blue</text>
+<path d="M682.579737275488 284H714.2119622697332" stroke="#77bbff" stroke-width="4"/>
+<circle cx="710.74" cy="270" r="5" fill="#77bbff" stroke="#101e30"/>
+<circle cx="699.61" cy="284" r="5" fill="#77bbff" stroke="#101e30"/>
+<circle cx="688.98" cy="298" r="5" fill="#77bbff" stroke="#101e30"/>
+<circle cx="690.31" cy="275" r="5" fill="#77bbff" stroke="#101e30"/>
+<circle cx="682.58" cy="290" r="5" fill="#77bbff" stroke="#101e30"/>
+<circle cx="691.01" cy="303" r="5" fill="#77bbff" stroke="#101e30"/>
+<path d="M714.21 275l9 9-9 9-9-9z" fill="white" stroke="#101e30"/>
+<text x="810" y="291" font-size="21" fill="#77bbff" text-anchor="start">21.57 – 22.88</text>
+<path d="M36 330H964" stroke="#35465b"/><path d="M46 349l8 8-8 8-8-8z" fill="white"/><circle cx="247" cy="357" r="6" fill="#bed1e5"/>
+<text x="65" y="364" font-size="18" fill="#dbedff" text-anchor="start">Generic LCD</text>
+<text x="264" y="364" font-size="18" fill="#dbedff" text-anchor="start">Six sample corrections</text>
+<text x="964" y="364" font-size="17" fill="#dbedff" text-anchor="end">Sansui S34GC8QS   /   v3   /   200 Hz</text>
+</g></svg>

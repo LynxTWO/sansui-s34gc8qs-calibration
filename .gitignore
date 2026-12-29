@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.dll
+*.obj
+*.exp
+*.lib
+*.exe
+*.icm
+*.icc
+*.ccss
+*.edr
+*.ccmx
+.venv/
+capture/*.csv
+capture/Spectrum-comparison/
+.DS_Store
+Thumbs.db
